@@ -132,7 +132,7 @@ export class BaseActorDataModel extends system.Base.SystemDataModel {
                 dice: -1
             },
             flux: {
-                value : this.calculMinMaxSens(this.hasFlux, this.competences.esprit.value, this.hasSensSurdev ), 
+                value : this.calculSensFlux(this.hasFlux, this.competences.esprit.value, this.hasSensSurdev ), 
                 dice: -1
             },
             instinct: {

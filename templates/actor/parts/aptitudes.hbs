@@ -12,7 +12,7 @@
                 <div class="field">
                     
                     <label data-action="{{#if ../../isVerrou }}aptitudeRoll{{else}}aptitudeUpdate{{/if}}" data-aptitude="{{ aptitude }}">
-                        <span>{{ localize (concat "glyphes.aptitudes." aptitude ".name") }} + {{isVerrou}}</span></br>
+                        <span>{{ localize (concat "glyphes.aptitudes." aptitude ".name") }}</span></br>
                         <span>(
                             {{#with (lookup ../../lists.aptitudes aptitude ) as |apt| }}
                                 {{#if apt.competencesText }}
