@@ -257,7 +257,7 @@ export class BaseActorDataModel extends system.Base.SystemDataModel {
     calculSensFlux(hasFlux, competenceEsprit, hasSensSurdev)
     {
         if(hasFlux) {
-            return null;
+            return 0;
         } else if(hasSensSurdev) {
             return Math.max(0, competenceEsprit );
         } else {
